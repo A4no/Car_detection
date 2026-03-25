@@ -1,0 +1,5 @@
+train: "DATA/Car_detection/vehicle dataset/train"
+val: "DATA/Car_detection/vehicle dataset/valid"
+
+nc: 1 # number of classes (license plate)
+names: ["plate"]
